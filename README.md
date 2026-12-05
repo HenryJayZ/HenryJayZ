@@ -180,8 +180,6 @@ currently = {
 
 **Tinkering in the terminal** &nbsp;·&nbsp; Linux Mint &nbsp;·&nbsp; 2026
 
-<img src="https://cdn.jsdelivr.net/gh/HenryJayZ/my_readme_profile@main/assets/views.svg" alt="Profile Views"/>
-
 </div>
 
 <!-- Footer wave - self-hosted -->
